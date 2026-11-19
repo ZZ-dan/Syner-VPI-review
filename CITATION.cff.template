@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the verified software release and accompanying manuscript when available."
+title: "Syner-VPI Workstation"
+type: software
+version: "0.4.3"
+# Template only: fill confirmed authors, repository URL, release date, and DOI.
+# No license or public-release date has been asserted.
+authors:
+  - name: "Syner-VPI Research"
+# repository-code: "https://github.com/OWNER/Syner-VPI-review"
+# date-released: "YYYY-MM-DD"
+# doi: ""
+abstract: "Windows research workstation with separate legacy CT and archived K40 inference workflows."

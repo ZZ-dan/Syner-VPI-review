@@ -1,0 +1,16 @@
+{
+  "python_syntax": true,
+  "javascript_syntax": true,
+  "server_startup": true,
+  "api_checks": {
+    "ping": true,
+    "/api/demo/real-case": true,
+    "/real_case_inputs.csv": true,
+    "/validation/step-1-real.png": true,
+    "k40_status": true,
+    "synthetic_k40_predict": true
+  },
+  "ct_inference_tested": false,
+  "desktop_gui_tested": false,
+  "timeout_seconds": 50
+}
