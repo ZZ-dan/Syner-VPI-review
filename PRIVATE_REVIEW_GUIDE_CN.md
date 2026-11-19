@@ -1,6 +1,10 @@
 # Syner VPI 私有审稿软件说明
 
-已按用户要求准备私有审稿构建，拟发布至ZZ-dan账号下的Syner-VPI-review。在线创建与上传状态以UPLOAD_STATUS.json和本轮最终回复为准。
+私有仓库：https://github.com/ZZ-dan/Syner-VPI-review
+
+已发布的私有审稿预发布版本：https://github.com/ZZ-dan/Syner-VPI-review/releases/tag/0.4.3-review
+
+仓库私有状态、附件大小及GitHub服务器SHA256已核对。私有链接只对获授权账户可见。
 
 ## 本地构建
 
